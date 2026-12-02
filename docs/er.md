@@ -10,8 +10,14 @@ config:
   theme: base
   layout: elk
   themeVariables:
-    lineColor: "#b8b8b8"
-    tertiaryColor: "#838d97"
+    darkMode: true
+    primaryColor: "#213B56"
+    primaryBorderColor: "#437BC8"
+    primaryTextColor: "#E6EDF3"
+    secondaryColor: "#192633"
+    tertiaryColor: "#192633"
+    lineColor: "#8B9DB0"
+    textColor: "#E6EDF3"
 ---
 erDiagram
 
